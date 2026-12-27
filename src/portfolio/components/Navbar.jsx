@@ -140,7 +140,7 @@ export default function Navbar() {
                 className="h-10 sm:h-12 md:h-14 lg:h-16 w-auto object-contain"
                 style={{ maxHeight: "64px" }}
               />
-              <span className="text-left leading-tight">
+              <span className="text-left leading-tight md:hidden">
                 <span className="block text-sm sm:text-base font-bold text-white">Tech By Henry</span>
                 <span className="block text-[11px] sm:text-xs text-gray-400">Henry Iheonu · Iheonu</span>
               </span>
