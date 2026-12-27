@@ -314,7 +314,7 @@ export default function About() {
                     <div className="absolute inset-1 sm:inset-3 rounded-full border border-cyan-500/40 animate-spin-reverse"></div>
                     <div className="absolute inset-3 sm:inset-6 rounded-full flex items-center justify-center text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black text-white shadow-xl border border-white/10 group-hover:scale-110 transition-transform duration-300">
                       <img
-                        src="/contact2.png"
+                        src="/henry-iheonu.jpg"
                         alt="Henry Iheonu, full-stack software engineer in Lagos, Nigeria"
                         loading="lazy"
                         ref={avatarImgRef}
@@ -328,7 +328,7 @@ export default function About() {
                         }}
                         onClick={openZoom}
                         style={{ backgroundColor: '#000' }}
-                        className="w-full h-full object-cover rounded-full cursor-pointer"
+                        className="w-full h-full object-cover object-top rounded-full cursor-pointer"
                       />
                     </div>
                   </div>
@@ -489,7 +489,7 @@ export default function About() {
             {/* Tap image to close (mobile-friendly) */}
             <img
               ref={zoomImgRef}
-              src="/contact2.png"
+              src="/henry-iheonu.jpg"
               alt="Portrait of Henry Iheonu, full-stack software engineer"
               onClick={() => setIsZoomOpen(false)}
               style={{ ...computeZoomStyle(), backgroundColor: '#000' }}

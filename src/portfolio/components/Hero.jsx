@@ -128,7 +128,7 @@ export default function Hero() {
     <section
       id="home"
       aria-label="Hero"
-      className="relative overflow-visible flex items-center justify-center px-4 sm:px-6 py-12"
+      className="relative overflow-visible flex items-center justify-center px-4 sm:px-6 pt-24 pb-8"
     >
       {/* Floating Code Elements */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
@@ -158,16 +158,14 @@ export default function Hero() {
 
       {/* Main content */}
       <div className="relative z-10 w-full max-w-7xl mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center min-h-[60vh] lg:min-h-[80vh]">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center lg:min-h-[60vh]">
 
           {/* LEFT: Titles */}
           <div className="lg:col-span-7 lg:col-start-2 text-center lg:text-left">
-            <h1 className="text-2xl xs:text-3xl sm:text-4xl md:text-6xl xl:text-7xl font-black leading-none bg-clip-text text-transparent bg-gradient-to-r from-white via-purple-200 to-cyan-200 mb-2">
-              Tech By Henry
+            {/* Hidden so it doesn't repeat the animated headline, which starts with the same name. */}
+            <h1 className="sr-only">
+              Tech By Henry — Henry Iheonu (Iheonu), Full-Stack Software Engineer in Lagos, Nigeria
             </h1>
-            <p className="text-base sm:text-lg md:text-2xl text-white font-semibold mb-3">
-              Henry Iheonu · Iheonu
-            </p>
 
             {/* Badge */}
             <div className="inline-flex items-center gap-2 px-3 py-1.5 sm:px-4 sm:py-2 bg-gradient-to-r from-purple-600/20 to-cyan-600/20 border border-purple-500/30 rounded-full text-xs sm:text-sm text-purple-300 mb-4 backdrop-blur-sm animate-fade-in">
@@ -176,7 +174,7 @@ export default function Hero() {
             </div>
 
             {/* HEADLINE switcher with side rail */}
-            <div className="relative mb-3 sm:mb-4">
+            <div className="relative px-4 mb-3 sm:mb-4">
               {/* Rail */}
               <div
                 className={`absolute top-1/2 -translate-y-1/2 h-10 sm:h-12 md:h-14 ${headlineRailSide === "left" ? "left-0 border-l-4" : "right-0 border-r-4"} border-cyan-400/70`}
@@ -187,8 +185,8 @@ export default function Hero() {
                 <div
                   key={`headline-out-${index}-${dir}-${animating}`}
                   className={[
-                    "inline-block font-black leading-none bg-clip-text text-transparent",
-                    "text-xl xs:text-2xl sm:text-3xl md:text-5xl xl:text-6xl",
+                    "inline-block font-black leading-tight pb-1 bg-clip-text text-transparent",
+                    "text-2xl xs:text-3xl sm:text-4xl md:text-6xl xl:text-7xl",
                     "bg-gradient-to-r from-white via-purple-200 to-cyan-200",
                     animating
                       ? (headlineGoingRight ? "anim-out-right" : "anim-out-left")
@@ -204,8 +202,8 @@ export default function Hero() {
                   <div
                     key={`headline-in-${nextIndex}-${dir}`}
                     className={[
-                      "inline-block font-black leading-none bg-clip-text text-transparent absolute inset-0",
-                      "text-xl xs:text-2xl sm:text-3xl md:text-5xl xl:text-6xl",
+                      "inline-block font-black leading-tight pb-1 bg-clip-text text-transparent absolute inset-0",
+                      "text-2xl xs:text-3xl sm:text-4xl md:text-6xl xl:text-7xl",
                       "bg-gradient-to-r from-white via-purple-200 to-cyan-200",
                       headlineGoingRight ? "anim-in-from-left" : "anim-in-from-right",
                     ].join(" ")}
@@ -218,7 +216,7 @@ export default function Hero() {
             </div>
 
             {/* SUBTITLE switcher with opposite rail */}
-            <div className="relative mb-4 sm:mb-6">
+            <div className="relative px-4 mb-4 sm:mb-6">
               <div
                 className={`absolute top-1/2 -translate-y-1/2 h-6 sm:h-7 md:h-8 ${subtitleRailSide === "left" ? "left-0 border-l-4" : "right-0 border-r-4"} border-purple-400/70`}
               />
@@ -257,19 +255,19 @@ export default function Hero() {
 
             {/* Roles */}
             <div className="mb-6 sm:mb-8 relative">
-              <div className="absolute -left-3 top-0 w-1 h-full bg-gradient-to-b from-purple-500 to-cyan-500 rounded-full opacity-60 hidden md:block"></div>
-              <p className="text-base sm:text-lg md:text-2xl text-gray-300 font-light mb-1 sm:mb-2 pl-0 sm:pl-6">
+              <div className="absolute -left-3 top-0 w-1 h-full bg-gradient-to-b from-purple-500 to-cyan-500 rounded-full opacity-60 hidden lg:block"></div>
+              <p className="text-base sm:text-lg md:text-2xl text-gray-300 font-light mb-1 sm:mb-2 lg:pl-6">
                 Full-Stack Software Engineer
               </p>
-              <p className="text-sm sm:text-base md:text-lg text-purple-300 pl-0 sm:pl-6 font-medium">
+              <p className="text-sm sm:text-base md:text-lg text-purple-300 lg:pl-6 font-medium">
                 Tech By Henry · Henry Iheonu · Lagos, Nigeria
               </p>
-              <div className="w-20 sm:w-24 h-1 bg-gradient-to-r from-purple-500 to-cyan-500 mt-3 sm:mt-4 rounded-full ml-0 sm:ml-6 shadow-lg shadow-purple-500/30"></div>
+              <div className="w-20 sm:w-24 h-1 bg-gradient-to-r from-purple-500 to-cyan-500 mt-3 sm:mt-4 rounded-full mx-auto lg:ml-6 shadow-lg shadow-purple-500/30"></div>
             </div>
 
             {/* About */}
             <div className="relative">
-              <p className="text-sm sm:text-base md:text-xl text-gray-400 max-w-lg leading-relaxed mb-8 sm:mb-12 mx-auto lg:mx-0 backdrop-blur-sm bg-black/20 p-3 sm:p-4 rounded-lg border border-white/10">
+              <p className="text-sm sm:text-base md:text-xl text-gray-400 max-w-lg leading-relaxed mb-8 sm:mb-12 lg:mb-0 mx-auto lg:mx-0 backdrop-blur-sm bg-black/20 p-3 sm:p-4 rounded-lg border border-white/10">
                 Official portfolio of <span className="text-white font-semibold">Tech By Henry</span> —{" "}
                 <span className="text-white font-semibold">Henry Iheonu</span> (Iheonu), a design-minded full-stack
                 software engineer building React, Django, and HTML/CSS products from{" "}
@@ -308,7 +306,7 @@ export default function Hero() {
         </div>
 
         {/* Actions */}
-        <div className="flex flex-col sm:flex-row gap-3 sm:gap-6 justify-center mt-6 sm:mt-8 lg:mt-12 px-4">
+        <div className="flex flex-col sm:flex-row gap-3 sm:gap-6 justify-center mt-6 sm:mt-8 px-4">
           <button
             onClick={() => {
               if (isDesktop) {
@@ -340,7 +338,7 @@ export default function Hero() {
         </div>
 
         {/* Scroll indicator */}
-        <div className="absolute bottom-6 left-1/2 transform -translate-x-1/2 animate-bounce hidden sm:block">
+        <div className="mt-8 justify-center animate-bounce hidden sm:flex">
           <div className="relative">
             <div className="w-6 h-10 border-2 border-white/30 rounded-full flex justify-center backdrop-blur-sm bg-black/20">
               <div className="w-1 h-3 bg-gradient-to-b from-purple-400 to-cyan-400 rounded-full mt-2 animate-pulse"></div>
