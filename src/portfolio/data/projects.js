@@ -1,6 +1,12 @@
 // src/portfolio/data/projects.js
 const projects = [
   {
+    title: "MovieHub",
+    description: "A movie and TV discovery app with smart search that shows results live as they're found.",
+    techStack: ["React", "Django Rest Framework", "FastAPI", "PostgreSQL"],
+    website: "https://my-movie-hub.vercel.app/"
+  },
+  {
     title: "Events Management App",
     description: "A full-stack web app that lets users create and manage view events. Built with DRF for the backend and React for the frontend.",
     techStack: ["React", "Django", "PostgreSQL", "Django Rest Framework"],
